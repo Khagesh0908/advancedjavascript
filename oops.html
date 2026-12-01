@@ -36,5 +36,58 @@
         let student2 = new student();
         student2.display("Ishant","IT");
     </script>
+    
+    <script>
+        // constructor Method
+        class student3{
+            constructor(){
+                document.write("Hello constructor call directly" + "<br>");
+            }
+        }
+        let s1 = new student3();
+
+    </script>
+    <script>
+        //A constructor is a special methos inside a class that is automatically called when we create object
+        class person{
+            constructor(name,age){ //counstructor method
+                this.p_name = name; //assign value to the objects peropery
+                this.p_age = age;//refres to the current object being created
+                this.display(); //method called insidde the constructor
+            }
+            display(){
+                document.write(`Name : ${this.p_name} , Age : ${this.p_age}`);
+            }
+        }
+        const p1 = new person("karan", 22);
+        const p2 = new person("Khagesh", 22);
+         //p1.display();
+        //p2.display();
+    </script>
+
+    <script>
+        class student4{
+            constructor(name, course) {
+                this.name = name;
+                this.course = course;
+                this.display;
+            }
+            display(){
+                console.log(`Name : ${this.name}`);
+                console.log(`course : ${this.course}`);
+            }
+            //Static Method
+            static collegeName(){
+                console.log("PCCCS");
+            }
+        }
+        let student_s = new student4("Khagesh", "CS");
+        student_s.display();
+
+        //calling ststic method using classname - classnmae,staticmethod name
+        //static method belongs only to the Class
+        student4.collegeName();
+        
+    </script>
 </body>
 </html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inheritance</title>
+</head>
+<body>
+
+<script>
+    // parent class
+    class person {
+        constructor(name, age) {
+            this.name = name;
+            this.age = age;
+        }
+
+        showinfo() {
+            document.write(
+                `<h1>Person Info :</h1>
+                Name : ${this.name} <br>
+                Age : ${this.age} <br><br>`
+            );
+        }
+    }
+
+    // child class
+    class student extends person {
+        constructor(name, age, rollno) {
+            super(name, age);
+            this.rollno = rollno;
+        }
+
+        showstudent() {
+            document.write(
+                `<h1>Student Info :</h1>
+                Name : ${this.name} <br>
+                Age : ${this.age} <br>
+                Roll No : ${this.rollno} <br><br>`
+            );
+        }
+    }
+
+    class GraduateStudent extends Students{
+        constructor(name,age,rollno,degree){
+            super(name,age,rollno);
+             this.degree = degree;
+        }
+        showGraduate(){
+            document.write(`<br> Degree - $(this.degree)`);
+        }
+    }
+    const g1 = new GraduateStudent("Ishant", 21, 1005, "BCS");
+    g1.showstudent(); //from student
+    g1.showGraduate(); //from graduateStudents
+    g1.show(); //fromPerson
+</script>
+</body>
+</html>
+</body>
+</html>
